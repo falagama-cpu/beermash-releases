@@ -1,6 +1,6 @@
 {
-  "versao": "1.17.1",
+  "versao": "1.17.2",
   "build": "20261207",
   "url_exe": "https://github.com/falagama-cpu/beermash-releases/releases/latest/download/BeerMash-Setup.exe",
-  "notas": "Rastreabilidade\n- Corrigido: na ficha do lote e no detalhe do lote, a quantidade de cada\n  insumo aparecia com a unidade da nota fiscal, embora o número estivesse\n  na unidade de estoque. Ex.: \"100 SC\" de malte eram 100 kg; \"375 KG\" de\n  lúpulo eram 375 g. Agora mostra a unidade certa (\"180 kg\") e, quando a\n  nota é em outra unidade, quanto isso dá na nota (\"7,2 SAC na nota\") —\n  o que se confere com a NF num recall.\n- Recall: a lista de lotes que usaram o insumo passou a mostrar a unidade\n  junto da quantidade.\n\nManual\n- Nova tabela \"Câmera: computador ou celular\", explicando quando a câmera\n  funciona para ler QR Code (no computador do sistema funciona direto; no\n  celular depende de o sistema ser acessado por endereço seguro https)."
+  "notas": "Fatura do PDV\n- Corrigido: na tela \"Gerar Fatura\", com um pedido pago em parte, o\n  \"Selecionado\" somava o valor cheio dos pedidos e não batia com o saldo\n  em aberto. Agora mostra o que falta receber, com a conta embaixo\n  (\"pedidos R$ X − já pago R$ Y\").\n- O pedido com pagamento parcial mostra na própria linha quanto já foi\n  pago e quanto falta.\n- A fatura impressa e a mensagem de WhatsApp já descontavam o valor pago\n  e continuam iguais.\n\nManual\n- Explica o novo total da fatura com pagamento parcial."
 }
